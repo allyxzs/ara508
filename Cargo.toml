@@ -1,0 +1,18 @@
+[package]
+name = "ara508"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 508 Terceira Idade — caixa organizadora semanal local: horários informados pelo usuário, consultas, companhia, contatos e registro de tomadas, sem rede e sem crates externas. Não orienta medicação nem dose."
+license = "MIT"
+
+[lib]
+name = "ara508"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara508"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
