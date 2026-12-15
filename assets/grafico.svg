@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="380" viewBox="0 0 820 380">
+<rect width="100%" height="100%" fill="#fdf6e9"/>
+<text x="410" y="36" text-anchor="middle" font-family="Georgia,serif" font-size="23" fill="#43301c">ARA 508 Terceira Idade — a caixinha da semana</text>
+<text x="410" y="60" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#7a5c33">lembretes cadastrados por período do dia · 34 na semana · gerado pelo próprio código</text>
+<text x="168" y="116" text-anchor="end" font-family="Georgia,serif" font-size="17" fill="#43301c">madrugada</text>
+<rect x="180" y="92" width="520" height="36" rx="9" fill="#efe3cb" stroke="#b89b6a"/>
+<text x="712" y="116" font-family="Georgia,serif" font-size="18" font-weight="bold" fill="#43301c">0</text>
+<text x="168" y="174" text-anchor="end" font-family="Georgia,serif" font-size="17" fill="#43301c">manhã</text>
+<rect x="180" y="150" width="520" height="36" rx="9" fill="#efe3cb" stroke="#b89b6a"/>
+<rect x="180" y="150" width="464.3" height="36" rx="9" fill="#d9a441"/>
+<text x="712" y="174" font-family="Georgia,serif" font-size="18" font-weight="bold" fill="#43301c">13</text>
+<text x="168" y="232" text-anchor="end" font-family="Georgia,serif" font-size="17" fill="#43301c">tarde</text>
+<rect x="180" y="208" width="520" height="36" rx="9" fill="#efe3cb" stroke="#b89b6a"/>
+<rect x="180" y="208" width="250.0" height="36" rx="9" fill="#c96f3b"/>
+<text x="712" y="232" font-family="Georgia,serif" font-size="18" font-weight="bold" fill="#43301c">7</text>
+<text x="168" y="290" text-anchor="end" font-family="Georgia,serif" font-size="17" fill="#43301c">noite</text>
+<rect x="180" y="266" width="520" height="36" rx="9" fill="#efe3cb" stroke="#b89b6a"/>
+<rect x="180" y="266" width="500.0" height="36" rx="9" fill="#3d5a80"/>
+<text x="712" y="290" font-family="Georgia,serif" font-size="18" font-weight="bold" fill="#43301c">14</text>
+<text x="410" y="356" text-anchor="middle" font-family="Georgia,serif" font-size="12" fill="#7a5c33">só organiza horários informados — não orienta medicação nem dose</text>
+</svg>
